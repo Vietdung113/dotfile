@@ -1,0 +1,13 @@
+# Plugin manager (bootstrapped automatically by init.lua)
+lazy.nvim/
+
+# Plugin runtime data / installs
+plugin/
+after/plugin/
+.netrwhist
+
+# Claude Code local
+.claude/
+
+# OS
+.DS_Store
